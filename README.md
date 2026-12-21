@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/NeelamVarun/leetcode-solutions/tree/master/0189-rotate-array) |
+| [1046-last-stone-weight](https://github.com/NeelamVarun/leetcode-solutions/tree/master/1046-last-stone-weight) |
 ## Math
 |  |
 | ------- |
@@ -46,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NeelamVarun/leetcode-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/NeelamVarun/leetcode-solutions/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
