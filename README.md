@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/NeelamVarun/leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/NeelamVarun/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/NeelamVarun/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [1642-furthest-building-you-can-reach](https://github.com/NeelamVarun/leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 ## Math
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/NeelamVarun/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/NeelamVarun/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/NeelamVarun/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [1642-furthest-building-you-can-reach](https://github.com/NeelamVarun/leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 ## Design
 |  |
 | ------- |
@@ -114,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/NeelamVarun/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## Greedy
+|  |
+| ------- |
+| [1642-furthest-building-you-can-reach](https://github.com/NeelamVarun/leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 <!---LeetCode Topics End-->
